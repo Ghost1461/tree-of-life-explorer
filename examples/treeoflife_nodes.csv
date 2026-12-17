@@ -1,0 +1,7 @@
+node_id,node_name,child_nodes,leaf_node,tolorg_link,extinct,confidence,phylesis
+1,Demo life,2,0,0,0,0,0
+2,Branch A,2,0,0,0,0,0
+3,Branch B,1,0,0,0,0,0
+4,"Example, alpha",0,1,0,0,0,0
+5,Example beta,0,1,0,0,0,0
+6,Example gamma,0,1,0,0,0,0
