@@ -126,13 +126,3 @@ tree-of-life-explorer/
 ├── .gitignore
 └── README.md
 ```
-
-## Academic Context
-
-Individual course project by **Taha Buğra Küçükenez**.
-
-For the portfolio version, machine-specific paths were removed, the Java
-package name was standardized, CSV parsing was repaired for quoted fields,
-invalid tree structures and missing IDs were handled, and the structural leaf
-count was added alongside the original dataset flag count. The original
-tree traversal, ancestor and backtracking algorithms were retained.
